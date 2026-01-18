@@ -6,7 +6,7 @@ import { Outlet } from 'react-router-dom'
 
 const Body = () => {
   return (
-    <div className='flex'>
+    <div className='w-full flex'>
       <Sidebar />
       <Outlet />
     </div>
